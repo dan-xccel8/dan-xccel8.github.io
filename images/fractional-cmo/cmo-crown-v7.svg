@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="568" viewBox="145 82 910 568">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#d98a2b"/><stop offset=".45" stop-color="#f0a83e"/><stop offset="1" stop-color="#f6c26b"/>
+</linearGradient></defs>
+<g transform="translate(130,95)" stroke="#1a1206" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M165 310 L205 205 L245 310 Z" fill="#b97a2e"/>
+  <path d="M695 310 L735 205 L775 310 Z" fill="#b97a2e"/>
+  <path d="M75 185 L115 455 L825 455 L865 185 Q770 325 655 312 Q575 175 470 82 Q365 175 285 312 Q170 325 75 185 Z" fill="url(#gold)"/>
+  <path d="M210 335 Q285 360 360 335" fill="none" stroke-width="5" opacity=".75"/>
+  <path d="M580 335 Q655 360 730 335" fill="none" stroke-width="5" opacity=".75"/>
+  <path d="M90 432 Q470 398 850 432 Q866 434 864 465 L860 525 Q470 568 80 525 L76 465 Q74 434 90 432 Z" fill="url(#gold)"/>
+  <path d="M118 468 Q470 438 822 468" fill="none" stroke="#ffd28a" stroke-width="7" opacity=".65"/>
+  <circle cx="75" cy="158" r="52" fill="url(#gold)"/>
+  <circle cx="865" cy="158" r="52" fill="url(#gold)"/>
+  <circle cx="205" cy="182" r="34" fill="#c98a3a"/>
+  <circle cx="735" cy="182" r="34" fill="#c98a3a"/>
+  <circle cx="470" cy="62" r="68" fill="url(#gold)"/>
+</g></svg>
