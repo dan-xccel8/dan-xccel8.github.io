@@ -60,6 +60,9 @@ https://www.xccel8.com/services/mobile-apps/
 UAE e-invoicing — Zoho Books e-invoicing setup, ERP integration and an upload portal, delivered through a MoF-accredited ASP partner.
 https://www.xccel8.com/services/e-invoicing/
 
+Clinic management software in Dubai and the UAE — EMR, appointments, queues, pharmacy, lab, radiology and insurance e-claims for clinics and medical centres, connected to NABIDH, Riayati and Malaffi and integrated with Zoho Books. 300+ clinics and medical centres, 3,000+ clinicians, 12+ years building healthcare software. Fixed quote after a free demo:
+https://www.xccel8.com/services/clinic-software/
+
 ### Compute & Cloud
 Cloud, on-premises & hybrid infrastructure — servers, HCI, storage, backup, and disaster recovery.
 https://www.xccel8.com/compute/
