@@ -4,7 +4,7 @@
 
 ## About
 
-XCCEL8 Advanced Solutions LLC is a Dubai-based IT solutions company serving SMEs across the UAE and GCC, with dedicated Zoho CRM and Zoho Books implementation services for businesses in the UK and USA. We cover four pillars: Network Infrastructure, Business Applications, Compute & Cloud, and Cyber + Physical Security. We are a Zoho authorised partner, and resellers for Microsoft, Fortinet, Sophos, Lenovo, Honeywell and other global technology brands.
+XCCEL8 Advanced Solutions LLC is a Dubai-based IT solutions company serving SMEs across the UAE and GCC, with dedicated Zoho CRM and Zoho Books implementation services for businesses in the UK and USA. We cover four pillars: Network Infrastructure, Business Applications, Compute & Cloud, and Cyber + Physical Security. We are a Zoho authorised partner and a Microsoft Partner registered in the Microsoft Cloud AI Partner Program, and resellers for Microsoft, Fortinet, Sophos, Lenovo, Honeywell and other global technology brands.
 
 - **Location:** Al Nahda, Dubai, United Arab Emirates
 - **Phone:** +971 50 725 2206
@@ -23,6 +23,12 @@ https://www.xccel8.com/network/
 ### Business Applications
 Zoho (Books, CRM, People, Creator), Microsoft 365, ERP/CRM/HRMS implementation, accounting software, e-invoicing (UAE FTA-compliant via MoF-accredited ASP).
 https://www.xccel8.com/application/
+
+Microsoft Dynamics 365 implementation in Dubai, UAE and GCC by Xccel8, a Microsoft Partner — Business Central, ERP and CRM, licensing through distributors, migration, UAE VAT and e-invoicing:
+https://www.xccel8.com/brands/microsoft/dynamics365/
+
+Microsoft Dynamics 365 Business Central implementation in Dubai, UAE and GCC — finance, sales, purchasing, inventory, manufacturing and projects in one cloud ERP, with UAE VAT configured and e-invoicing available. Essentials USD 80 and Premium USD 110 per user per month:
+https://www.xccel8.com/brands/microsoft/dynamics365/business-central/
 
 Zoho CRM implementation, migration and training — UAE:
 https://www.xccel8.com/brands/zoho/crm/
