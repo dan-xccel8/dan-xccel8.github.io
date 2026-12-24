@@ -96,6 +96,9 @@ https://www.xccel8.com/services/events-management/
 Branded business materials — business cards, signage, roll-ups and vehicle branding, designed and produced end to end.
 https://www.xccel8.com/services/branded-materials/
 
+Healthcare & speciality medical centre IT solutions in the UAE — compliant EMR, insurance e-claims, SIRA CCTV and AMC support:
+https://www.xccel8.com/industries/healthcare/
+
 ## Who We Serve
 
 Small and medium enterprises (10–500 employees) in the UAE and GCC across trading, retail, hospitality, healthcare, education, professional services, and light industry; and businesses in the UK and USA for Zoho CRM and Zoho Books implementation.
@@ -108,6 +111,8 @@ Small and medium enterprises (10–500 employees) in the UAE and GCC across trad
 - Contact: https://www.xccel8.com/contact/
 
 ### Cyber Security Services
+Cyber security services in Dubai, UAE — managed SOC, VAPT, email security, DLP, DMARC, PAM and more, serving the UAE and GCC:
+https://www.xccel8.com/security/cyber-security/
 Managed SOC Services, VAPT & Penetration Testing, Email Security, Data Loss Prevention (DLP), DMARC & Brand Protection and Privileged Access Management (PAM) from Dubai, serving the UAE, Saudi Arabia, Bahrain, Qatar, Oman and Kuwait:
 https://www.xccel8.com/security/managed-soc-services-dubai/
 https://www.xccel8.com/security/vapt-penetration-testing-dubai/
