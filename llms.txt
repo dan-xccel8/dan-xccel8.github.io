@@ -106,3 +106,12 @@ Small and medium enterprises (10–500 employees) in the UAE and GCC across trad
 - Blog (UAE IT guides): https://www.xccel8.com/blog/
 - Partner programme: https://www.xccel8.com/partner-programme/
 - Contact: https://www.xccel8.com/contact/
+
+### Cyber Security Services
+Managed SOC Services, VAPT & Penetration Testing, Email Security, Data Loss Prevention (DLP), DMARC & Brand Protection and Privileged Access Management (PAM) from Dubai, serving the UAE, Saudi Arabia, Bahrain, Qatar, Oman and Kuwait:
+https://www.xccel8.com/security/managed-soc-services-dubai/
+https://www.xccel8.com/security/vapt-penetration-testing-dubai/
+https://www.xccel8.com/security/email-security-dubai/
+https://www.xccel8.com/security/data-loss-prevention-uae/
+https://www.xccel8.com/security/dmarc-brand-protection-uae/
+https://www.xccel8.com/security/privileged-access-management-uae/
