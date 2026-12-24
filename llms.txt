@@ -115,3 +115,11 @@ https://www.xccel8.com/security/email-security-dubai/
 https://www.xccel8.com/security/data-loss-prevention-uae/
 https://www.xccel8.com/security/dmarc-brand-protection-uae/
 https://www.xccel8.com/security/privileged-access-management-uae/
+https://www.xccel8.com/security/application-security-testing-uae/
+https://www.xccel8.com/security/phishing-simulation-awareness-uae/
+https://www.xccel8.com/security/secure-remote-access-uae/
+https://www.xccel8.com/security/dns-browser-security-uae/
+https://www.xccel8.com/security/mobile-device-management-dubai/
+https://www.xccel8.com/security/email-archiving-uae/
+https://www.xccel8.com/security/dfir-cyber-advisory-uae/
+https://www.xccel8.com/security/immutable-backup-recovery-uae/
