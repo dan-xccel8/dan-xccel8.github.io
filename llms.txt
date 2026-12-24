@@ -137,3 +137,4 @@ https://www.xccel8.com/brands/paloalto/
 https://www.xccel8.com/brands/crowdstrike/
 https://www.xccel8.com/brands/sentinelone/
 https://www.xccel8.com/brands/proofpoint/
+https://www.xccel8.com/brands/trend-micro/
